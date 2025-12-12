@@ -1,0 +1,532 @@
+====== github_new.sh =======================
+Mon Nov 24 16:56:39 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 17:20:35 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 17:42:42 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:00:50 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:13:18 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:49:16 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:52:50 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:54:37 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:57:02 EST 2025
+Error pushing [-1] - Failed to retrieve list of SSH authentication methods: Error waiting on socket
+====== github_new.sh =======================
+Mon Nov 24 18:58:36 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 18:59:09 EST 2025
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+====== github_new.sh =======================
+Mon Nov 24 18:59:42 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 21:03:15 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 21:14:05 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+Mon Nov 24 21:25:36 EST 2025
+====== github_new.sh =======================
+Mon Nov 24 21:42:09 EST 2025
+====== github_new.sh =======================
+Mon Nov 24 21:49:36 EST 2025
+====== github_new.sh =======================
+Mon Nov 24 21:51:02 EST 2025
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github_new.sh =======================
+====== github =======================
+Wed Nov 26 20:44:46 EST 2025
+Unable to resolve upstream reference.
+USAGE: rebase <upstream>
+           Makes <upstream> part of this branch's history.
+       rebase [--abort|--continue]
+           --abort: Cancels an existing rebase.
+           --continue: Continues a paused rebase.
+Bad news:
+ revspec 'origin' not found
+====== github =======================
+Thu Nov 27 12:23:46 EST 2025
+Unable to resolve upstream reference.
+USAGE: rebase <upstream>
+           Makes <upstream> part of this branch's history.
+       rebase [--abort|--continue]
+           --abort: Cancels an existing rebase.
+           --continue: Continues a paused rebase.
+Bad news:
+ revspec 'origin' not found
+====== github =======================
+Thu Nov 27 12:27:14 EST 2025
+Error pushing [-1] - SSH could not write data: Unable to send channel data
+====== github =======================
+Thu Nov 27 17:51:00 EST 2025
+Unable to lookup remote [-3] - remote 'origin' does not exist
+====== github =======================
+Thu Nov 27 18:18:45 EST 2025
+Unable to lookup remote [-3] - remote 'origin' does not exist
+====== github =======================
+Thu Nov 27 18:58:19 EST 2025
+Unable to lookup remote [-3] - remote 'origin' does not exist
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+====== github =======================
+Sat Nov 29 14:43:22 EST 2025
+SSH authentication: Using private key: /var/mobile/Containers/Data/Application/E83CB2A4-52CA-4B0E-B108-8185C4F45DE6/Documents/.ssh/id_ed25519
+bc3c758e40f86af8ceade29a7abd9653bbd367d5	HEAD
+bc3c758e40f86af8ceade29a7abd9653bbd367d5	refs/heads/main
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github =======================
+Sat Nov 29 17:36:05 EST 2025
+Error pushing [-1] - not a valid reference 'main'
+merge failed [-13] - 5 uncommitted changes would be overwritten by merge
+Error pushing [-11] - cannot push non-fastforwardable reference
+====== github =======================
+Sat Nov 29 17:48:55 EST 2025
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 5 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+====== github =======================
+Sat Nov 29 18:37:57 EST 2025
+Unable to lookup remote [-12] - 'origin:a-Shell-backup' is not a valid remote name.
+commit 3c22999b5ed7446dfff38333a0f14ff2b4f62c20
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 08:46:04 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:43:22 EST 2025
+commit 7f307501fb96243b21b5bc11c80ede6bd570771b
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:43:23 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:43:23 EST 2025
+commit ed6e6c164b2b46f0d76d6b5ba1de748956b7d2ee
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:43:24 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:43:24 EST 2025
+commit e8ce1c0f24abfec2de57e82b7845883d51b581a3
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:43:25 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:43:25 EST 2025
+commit c9a16a5d6e606ae4321636ba67b2a1e3b0fd61cd
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:43:27 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:43:27 EST 2025
+commit a7db181af4a923287f3438410f10e4d011062589
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:43:28 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:45:23 EST 2025
+commit f10103078efa66f65b835cb2c500e93dbe4f20bc
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:45:24 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:45:24 EST 2025
+commit 09ef33d6d09b1c07cfee64b1d4b4c836be98b3a2
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:45:25 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:45:25 EST 2025
+commit 94434629f381de2cc1b18b2833886ca0436bf7d4
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:45:26 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:45:26 EST 2025
+commit f82bed8e4cfab6a4d0a5d58291dd15cb9d9c11b2
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:45:28 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:45:28 EST 2025
+commit 6394364180f10fe30ea862b8b89d00e57440f0fb
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:45:30 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:50:23 EST 2025
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-1] - failed to resolve address for github.com: nodename nor servname provided, or not known
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-1] - failed to resolve address for github.com: nodename nor servname provided, or not known
+commit 9d352d3cbbf7a3da9016efa6da9a298ac4cc6693
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:50:24 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 11:50:49 EST 2025
+Sun Nov 30 15:06:14 EST 2025
+commit db8a56624496510596b7e7ad653a9a55124698ac
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 11:50:49 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 20:22:00 EST 2025
++
+ [INFO] - GitHub Initializing Repository - 
+commit 0123286dc78e6758a69dcd99b8f23bba0df99a54
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 15:06:15 2025 -0500
+
+    Adding all files. Expections .gitignore
+
+Sun Nov 30 20:24:15 EST 2025
++
+ [INFO] - GitHub Initializing Repository - 
+commit 25ea3c013c02eb862996ac19b066f9206635a34a
+Author: VanYoshiko <khorihenry@hotmail.com>
+Date:   Sun Nov 30 20:22:03 2025 -0500
+
+    Adding all files. Expections .gitignore
+
++
+Sun Nov 30 20:50:29 EST 2025
+[INFO] - Init- 
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+[INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 21:23:34 EST 2025
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 21:25:08 EST 2025
+[INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 21:40:33 EST 2025
++
+Sun Nov 30 21:44:46 EST 2025
+[INFO] - Init - Host: github
+ - + date
+Sun Nov 30 21:44:46 EST 2025Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+[INFO] - Init - Host: github
+ - + date
+Sun Nov 30 21:48:00 EST 2025Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+[INFO] - Init - Host: github - + date
+Sun Nov 30 22:09:59 EST 2025Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+[INFO] - Init - Host: github - Sun Nov 30 22:12:03 EST 2025Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 22:15:00 EST 2025 - [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 22:31:27 EST 2025 - [34m[INFO] - Init - Host: github
+[0mError pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++
+Sun Nov 30 22:36:24 EST 2025 - [34m[INFO][0m - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++Sun Nov 30 23:18:24 EST 2025 - [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++Sun Nov 30 23:28:38 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++Sun Nov 30 23:33:48 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++Sun Nov 30 23:39:02 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 4 uncommitted changes would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
++Tue Dec  2 16:17:24 EST 2025 [34m[INFO][0m - Init - Host: github - commit bc3c758e40f86af8ceade29a7abd9653bbd367d5
++Tue Dec  2 16:18:03 EST 2025 [34m[INFO][0m - Init - Host: github - commit bc3c758e40f86af8ceade29a7abd9653bbd367d5
++Tue Dec  2 16:34:05 EST 2025 [34m[INFO][0m - Init - Host: github - +Tue Dec  2 17:49:50 EST 2025 [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+ [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+
+25/12/02
+'25/12/02 20:57:53' [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+
+'' [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+
+'25/12/02 21:00:13' [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+
+25/12/02 21:15:53 [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
+
+25/12/02 21:45:07 [34m[INFO][0m - Init - Host: github - bc3c758e40f86af8ceade29a7abd9653bbd367d5
++Tue Dec  2 23:46:36 EST 2025 [INFO] - Init - Host: github
++Tue Dec  2 23:46:38 EST 2025 [INFO] - Init - Host: github
++Tue Dec  2 23:46:40 EST 2025 [INFO] - Init - Host: github
++Tue Dec  2 23:46:42 EST 2025 [INFO] - Init - Host: github
+++Wed Dec  3 08:21:02 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
++Wed Dec  3 11:02:59 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
++Wed Dec  3 11:08:54 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 11:55:16+Wed Dec  3 11:55:16 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 11:55:2425/12/03 11:57:47+Wed Dec  3 11:57:47 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 11:57:5425/12/03 12:02:30+Wed Dec  3 12:02:30 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 12:02:39
++Wed Dec  3 12:06:38 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 12:06:46
++Wed Dec  3 12:43:29 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 12:43:3825/12/03 16:42:47+Wed Dec  3 16:42:47 EST 2025 [INFO] - Init - Host: github
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 16:43:0025/12/03 16:47:18Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 16:47:2525/12/03 17:08:26Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 17:08:3425/12/03 17:09:14Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 17:09:2525/12/03 17:12:40Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 17:12:48 17:46:48 Starting [34m[INFO][0m - Init - Host: github - Backup 7e14ee65d6746a7c552953405e25ee8ba02d88de  - 
+
+			25/12/03Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 17:46:55Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 18:32:00Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+Backup failed [31m[ERROR][0m 
+" "25/12/03 19:01:11Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 19:50:29 [31m[ERROR][0m Backup failed
+ Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 19:52:43 [31m[ERROR][0m Backup failed
+ Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 23:06:40 [31m[ERROR][0m Backup failed
+  25/12/03 23:47:06 [34m[INFO][0m - Init - Host: github - Starting Backup - fb95e55f7bc7e3ecea00402e7f862008fd07240a
+ Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/03 23:47:15 [31m[ERROR][0m Backup failed
+  25/12/04 13:51:49 [34m[INFO][0m - Init - Host: github - Starting Backup - d6be344daf8a406663f946da71a3a7560d844771 - Staged:5
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/04 13:51:59 [31m[ERROR][0m Backup failed
+  25/12/04 17:23:16 [34m[INFO][0m - Init - Host: github - Starting Backup - a6a33f1ab94ea6940d94a2a100a065dcce6b7763 - Staged:2
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/04 17:23:28 [31m[ERROR][0m Backup failed
+  25/12/04 17:40:26 [34m[INFO][0m - Init - Host: github - Starting Backup - a37c1979ad1f7207cf07faaebc721804168e430f - Staged:2
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/04 17:40:38 [31m[ERROR][0m Backup failed
+  25/12/04 17:49:32 [34m[INFO][0m - Init - Host: github - Starting Backup - 4aa685abcf39b016595e70f29c7e86c6810ee0e4 - Staged:2
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/04 17:49:40 [31m[ERROR][0m Backup failed
+  25/12/04 19:03:51 [34m[INFO][0m - Init - Host: github - Starting Backup - b444505b2054de188ec73b4d6b2580431c1a3bcd - Staged:2
+ - branch:main master origin/main  
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-1] - failed to resolve address for github.com: nodename nor servname provided, or not known
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-1] - failed to resolve address for github.com: nodename nor servname provided, or not known
+25/12/04 19:05:52 [31m[ERROR][0m Backup failed
+  25/12/05 00:46:27 [34m[INFO][0m - Init - Host: github - Starting Backup - 7b22fa2dde698acf213c39c7b9d143be7b99d31b - Staged:3
+ - branch:main master  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 00:46:40 [31m[ERROR][0m Backup failed
+  25/12/05 10:33:38 [34m[INFO][0m - Init - Host: github - Starting Backup - 5b86ced8675e86d5f6f215d9b6bda4d4f9bf3037 - Staged:1
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 10:33:58 [31m[ERROR][0m Backup failed
+  25/12/05 11:34:47 [34m[INFO][0m - Init - Host: github - Starting Backup - 29a79af072f941b4aaae8af98c21bbb68d4e8877 - Staged:3
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 11:35:08 [31m[ERROR][0m Backup failed
+  25/12/05 12:13:52 [34m[INFO][0m - Init - Host: github - Starting Backup - ad754134a33e14f57f9d160bb464b20866124b73 - Staged:3
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 12:14:11 [31m[ERROR][0m Backup failed
+  25/12/05 12:16:54 [34m[INFO][0m - Init - Host: github - Starting Backup - f0143698b0d284630dec2b85b43505575447371f - Staged:2
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 12:17:14 [31m[ERROR][0m Backup failed
+  25/12/05 12:49:34 [34m[INFO][0m - Init - Host: github - Starting Backup - 09c1f7a0eb509374718c51a94372e1866746a453 - Staged:3
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+conflict: a:NULL o:README.md t:README.md
+conflict: a:NULL o:readme.md t:readme.md
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 12:49:55 [31m[ERROR][0m Backup failed
+  25/12/05 13:49:57 [34m[INFO][0m - Init - Host: github - Starting Backup - 3a7a40167f0e88e9db622dd788b27e70f907a100 - Staged:4
+ - branch:main master origin/main  
+Bad news:
+ failed to resolve address for github.com: nodename nor servname provided, or not known
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 1 uncommitted change would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 13:51:05 [31m[ERROR][0m Backup failed
+  25/12/05 16:54:23 [34m[INFO][0m - Init - Host: github - Starting Backup - 1c289c090765dfd0479724489d33126838923ef8 - Staged:2
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 1 uncommitted change would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 16:54:52 [31m[ERROR][0m Backup failed
+  25/12/05 17:20:53 [34m[INFO][0m - Init - Host: github - Starting Backup - 5556c00afb10423d1fe275b8be49a6624dbff355 - Staged:1
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 1 uncommitted change would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 17:21:25 [31m[ERROR][0m Backup failed
+  25/12/05 17:54:57 [34m[INFO][0m - Init - Host: github - Starting Backup - 9acfb62167c248463885dd9cd4abe7055a244dee - Staged:3
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 1 uncommitted change would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 17:55:29 [31m[ERROR][0m Backup failed
+  25/12/05 21:24:29 [34m[INFO][0m - Init - Host: github - Starting Backup - 19e25de72ca5af558cc95b9b0bbd401517b0fc12 - Staged:5
+ - branch:main master origin/main  
+Error pushing [-11] - cannot push because a reference that you are trying to update on the remote contains commits that are not present locally.
+merge failed [-13] - 1 uncommitted change would be overwritten by merge
+Error pushing [-1] - not a valid reference 'main'
+25/12/05 21:25:15 [31m[ERROR][0m Backup failed
+ 

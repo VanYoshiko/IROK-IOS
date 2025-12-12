@@ -1,0 +1,13 @@
+*.webarchive 
+*.png 
+*.pdf
+.ash_history
+*.vim
+.ssh
+irok
+*.git
+test.txt
+test_i.sh
+.lesshst
+.lynxrc
+.viminfo
